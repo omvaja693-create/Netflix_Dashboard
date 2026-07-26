@@ -2,6 +2,12 @@
 
 This project is a Data Analytics dashboard built using **Microsoft Power BI**. It visualizes the Netflix dataset to reveal insights regarding content types, growth trends over time, and regional distribution.
 
+## 🖼️ Dashboard Preview
+
+![Netflix Dashboard](Netflix_dashboard.PNG)
+
+*Mobile-optimized view is also available in this repo → `mobile view netflix dashboard.PNG`*
+
 ## 📊 Key Insights & Features
 
 1.  **Content Composition:** Analysis reveals that **Movies** dominate the platform, accounting for **69.61%** of the content, while **TV Shows** make up the remaining **30.38%**.
